@@ -165,7 +165,7 @@ export const WEBSITE_WORKS: WorkItem[] = [
   },
   {
     id: "web4",
-    title: "Anti-shahid battalion",
+    title: "Anti shahid battalion",
     client: "Darknode",
     year: "2026",
     media: "video",
@@ -198,23 +198,23 @@ export const WEBSITE_WORKS: WorkItem[] = [
 export const BRANDING_FEATURES = [
   {
     id: "01",
-    title: "Fast-track your MVP with seamless branding",
+    title: "Fast track your MVP with seamless branding",
     body: "We help you launch with a strong visual identity from day one. Logo, UI/UX, and brand elements are crafted to reflect your product's essence. Quick execution without sacrificing quality.",
   },
   {
     id: "02",
     title: "Designed for startups, built to scale",
-    body: "Our branding approach grows with you, from MVP to full-scale launch. With flexible plans and scalable design systems, your brand is never boxed in by early limitations.",
+    body: "Our branding approach grows with you, from MVP to full scale launch. With flexible plans and scalable design systems, your brand is never boxed in by early limitations.",
   },
   {
     id: "03",
-    title: "All-in-one creative partner for your MVP",
+    title: "All in one creative partner for your MVP",
     body: "Logo, UI/UX, motion, and illustration, all done by one unified team. No need to manage multiple freelancers or vendors. You focus on the product, we handle the visuals.",
   },
   {
     id: "04",
     title: "Fast turnaround, on your timeline",
-    body: "We understand startup timelines, and our Business Plan guarantees execution within a month. Get investor-ready designs and presentation-friendly assets to confidently pitch your MVP.",
+    body: "We understand startup timelines, and our Business Plan guarantees execution within a month. Get investor ready designs and presentation friendly assets to confidently pitch your MVP.",
   },
 ] as const;
 
@@ -279,7 +279,7 @@ const SUBSCRIPTION_FEATURES = [
 
 const SUBSCRIPTION_FEATURES_EXTRA = [
   "2 Active Task in a day",
-  "1-2 day Turnaround",
+  "1 to 2 day Turnaround",
   "1 Art Director",
 ] as const;
 
@@ -322,7 +322,7 @@ export const PRICING_PLANS = [
         "Motion Design",
         "Illustration",
         "Landing Page & Development",
-        "1-2 Month Timelines",
+        "1 to 2 Month Timelines",
         "Unlimited Request",
         "Unlimited Revisions",
         "1 Art Director",
@@ -391,7 +391,7 @@ export const PROCESS_STEPS = [
     number: "04",
     title: "Approve & Receive Final Files",
     description:
-      "Once approved, we deliver all assets in ready-to-use formats. Your brand visuals are now complete, seamless, and impactful. Just download and launch.",
+      "Once approved, we deliver all assets in ready to use formats. Your brand visuals are now complete, seamless, and impactful. Just download and launch.",
   },
 ] as const;
 

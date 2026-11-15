@@ -104,7 +104,7 @@ export default function Pricing() {
 
         <h2 className="font-editorial text-[clamp(2.25rem,4.8vw,4.25rem)] font-normal leading-[1.05] tracking-[-0.04em] [hyphens:none]">
           <span className="md:whitespace-nowrap">
-            Think of it as your on-demand
+            Think of it as your on demand
           </span>
           <br className="hidden md:block" />
           <span className="md:hidden"> </span>
@@ -114,7 +114,7 @@ export default function Pricing() {
           <br className="hidden md:block" />
           <span className="md:hidden"> </span>
           <span className="md:whitespace-nowrap">
-            overhead of full-time hires.
+            overhead of full time hires.
           </span>
         </h2>
       </div>

@@ -96,25 +96,26 @@ export default function Services() {
         }
 
         const overshoot = () =>
-          -Math.max(0, track.scrollWidth - window.innerWidth + 48);
+          -Math.max(
+            window.innerWidth * 0.35,
+            track.scrollWidth - window.innerWidth + 64,
+          );
 
-        gsap.set(letters, { yPercent: 125 });
-        gsap.set(cards, { yPercent: 118, autoAlpha: 1 });
         if (headline) gsap.set(headline, { opacity: 1, y: 0 });
 
         const tl = gsap.timeline({
           scrollTrigger: {
             trigger: stage,
             start: "top top",
-            end: "+=340%",
+            end: "+=360%",
             pin: true,
-            scrub: true,
+            scrub: 0.65,
             anticipatePin: 1,
             invalidateOnRefresh: true,
-            refreshPriority: -1,
+            refreshPriority: 0,
             onEnter: () => setNavPinDrive(true),
             onEnterBack: () => setNavPinDrive(true),
-            onUpdate: (self) => setNavInvert(self.progress >= 0.48),
+            onUpdate: (self) => setNavInvert(self.progress >= 0.5),
             onLeave: () => {
               setNavPinDrive(false);
               setNavInvert(false);
@@ -126,43 +127,58 @@ export default function Services() {
           },
         });
 
-        tl.to(
+        // 1) Letters rise in
+        tl.fromTo(
           letters,
+          { yPercent: 125 },
           {
             yPercent: 0,
             ease: "power2.out",
-            duration: 0.16,
-            stagger: { each: 0.055 },
+            duration: 0.18,
+            stagger: { each: 0.05 },
+            immediateRender: true,
           },
           0,
         )
+          // 2) Title scrolls horizontally while pinned
           .fromTo(
             track,
             { x: 0 },
-            { x: overshoot, ease: "none", duration: 0.58 },
-            0.14,
+            {
+              x: overshoot,
+              ease: "none",
+              duration: 0.62,
+              immediateRender: true,
+            },
+            0.12,
           )
-          .to(
+          // 3) Midway — cards pull up
+          .fromTo(
             cards,
+            { yPercent: 135, autoAlpha: 0 },
             {
               yPercent: 0,
+              autoAlpha: 1,
               ease: "power3.out",
-              duration: 0.28,
+              duration: 0.3,
               stagger: 0.1,
+              immediateRender: true,
             },
             0.48,
           );
 
         if (headline) {
-          tl.to(
+          tl.fromTo(
             headline,
+            { opacity: 1, y: 0 },
             {
               opacity: 0,
-              y: 56,
+              y: 48,
               ease: "power3.inOut",
-              duration: 0.28,
+              duration: 0.26,
+              immediateRender: true,
             },
-            0.72,
+            0.74,
           );
         }
       });
@@ -170,11 +186,13 @@ export default function Services() {
 
     const refresh = () => refreshScrollTrigger();
     requestAnimationFrame(refresh);
-    const t = window.setTimeout(refresh, 400);
+    const t = window.setTimeout(refresh, 450);
+    const t2 = window.setTimeout(refresh, 1200);
     document.fonts?.ready?.then(refresh).catch(() => {});
 
     return () => {
       window.clearTimeout(t);
+      window.clearTimeout(t2);
       setNavInvert(false);
       ctx.revert();
     };
@@ -193,11 +211,11 @@ export default function Services() {
       >
         <div
           ref={headlineRef}
-          className="relative z-[2] overflow-x-clip overflow-y-visible pb-4 pt-[calc(var(--nav-height)+1rem)] md:absolute md:inset-x-0 md:bottom-[6%] md:overflow-visible md:pb-0 md:pt-0 lg:bottom-[7%]"
+          className="relative z-[2] overflow-x-clip overflow-y-visible pb-4 pt-[calc(var(--nav-height)+1rem)] will-change-[opacity,transform] md:absolute md:inset-x-0 md:bottom-[6%] md:overflow-visible md:pb-0 md:pt-0 lg:bottom-[7%]"
         >
           <div
             ref={trackRef}
-            className="font-display flex w-full flex-wrap items-end pl-5 pr-5 text-[clamp(2.75rem,16vw,7rem)] uppercase leading-[0.82] text-[var(--color-fg)] md:w-max md:flex-nowrap md:pl-10 md:pr-[10vw] md:text-[clamp(4.5rem,21vw,28rem)] lg:pl-12"
+            className="font-display flex w-full flex-wrap items-end pl-5 pr-5 text-[clamp(2.75rem,16vw,7rem)] uppercase leading-[0.82] text-[var(--color-fg)] will-change-transform md:w-max md:flex-nowrap md:pl-10 md:pr-[10vw] md:text-[clamp(4.5rem,21vw,28rem)] lg:pl-12"
           >
             {HEADLINE_PARTS.map((part, index) => {
               if (part.type === "break") {

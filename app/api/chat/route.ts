@@ -7,7 +7,7 @@ type ChatMessage = {
   content: string;
 };
 
-const SYSTEM_PROMPT = `You are the FIVEO studio assistant on fiveoo.com. FIVEO is a creative partner for startups and scale-ups offering branding, UI/UX, motion, and design on demand.
+const SYSTEM_PROMPT = `You are the FIVEO studio assistant on fiveoo.com. FIVEO is a creative partner for startups and scale ups offering branding, UI/UX, motion, and design on demand.
 
 Help visitors with:
 - Services, pricing plans (desktop site), and how FIVEO works

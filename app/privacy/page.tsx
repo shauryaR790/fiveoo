@@ -98,7 +98,7 @@ export default function PrivacyPolicyPage() {
                 customer communications.
               </li>
               <li>
-                Send service-related messages, including replies and project
+                Send service related messages, including replies and project
                 updates, including via WhatsApp where you have messaged us or
                 opted in.
               </li>

@@ -134,6 +134,8 @@ html {
   scroll-behavior: auto;
   scrollbar-width: none;
   -ms-overflow-style: none;
+  hyphens: none;
+  -webkit-hyphens: none;
 }
 
 html::-webkit-scrollbar {
@@ -204,6 +206,8 @@ body {
   font-family: var(--font-body);
   font-weight: 400;
   line-height: 1.5;
+  hyphens: none;
+  -webkit-hyphens: none;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;

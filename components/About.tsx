@@ -85,9 +85,9 @@ export default function About() {
               <p className="text-[19px] leading-[1.65] text-[var(--color-fg)]/85 md:text-[21px]">
                 At FIVEO, we&apos;re not just a design team. We&apos;re your
                 creative partners. We help brands grow with smart, consistent,
-                and purpose-driven design. From startups to scale-ups, our
-                subscription-based model gives you the flexibility to get
-                top-tier branding without the traditional agency fuss.
+                and purpose driven design. From startups to scale ups, our
+                subscription based model gives you the flexibility to get
+                top tier branding without the traditional agency fuss.
               </p>
             </div>
 

@@ -23,7 +23,7 @@ const inter = localFont({
 export const metadata: Metadata = {
   title: "FIVEO: Seamless Brand Identity",
   description:
-    "FIVEO is a creative partner for startups and scale-ups. Branding, UI/UX, and motion, on demand.",
+    "FIVEO is a creative partner for startups and scale ups. Branding, UI/UX, and motion, on demand.",
   other: {
     contact: "fiveoagency@gmail.com",
   },
