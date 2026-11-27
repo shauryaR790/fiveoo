@@ -118,14 +118,14 @@ function WorkCollectionFolders({
       className="relative mt-10 overflow-visible border-t border-[color-mix(in_srgb,var(--color-fg)_10%,transparent)] pt-8 md:mt-20 md:pt-16"
     >
       <div className="mb-6 flex flex-col gap-5 md:mb-10 md:gap-8 lg:mb-12 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
-        <h2
+        <h3
           data-selection-heading
           className="font-display text-left text-[clamp(1.85rem,9vw,5.25rem)] uppercase leading-[0.88] tracking-[-0.03em] text-[var(--color-fg)] md:text-[clamp(2rem,6.2vw,5.25rem)]"
         >
           Work
           <br />
           selection
-        </h2>
+        </h3>
         <p
           data-selection-copy
           className="max-w-[34rem] font-[family-name:var(--font-card)] text-[14px] font-light leading-[1.55] tracking-[-0.02em] text-[var(--color-fg)]/90 md:text-[17px] lg:max-w-[38%] lg:text-[18px]"
@@ -402,14 +402,14 @@ function PosAdShowcase() {
       className="relative mt-14 border-t border-[color-mix(in_srgb,var(--color-fg)_10%,transparent)] pt-10 md:mt-20 md:pt-16"
     >
       <div className="mb-8 flex flex-col gap-8 md:mb-10 lg:mb-12 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
-        <h2
+        <h3
           data-pos-reveal
           className="font-display text-left text-[clamp(2rem,6.2vw,5.25rem)] uppercase leading-[0.88] tracking-[-0.03em] text-[var(--color-fg)]"
         >
           The new
           <br />
           POS software
-        </h2>
+        </h3>
         <p
           data-pos-reveal
           className="max-w-[34rem] font-[family-name:var(--font-card)] text-[15px] font-light leading-[1.55] tracking-[-0.02em] text-[var(--color-fg)]/90 md:text-[17px] lg:max-w-[38%] lg:text-[18px]"
