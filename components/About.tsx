@@ -78,9 +78,7 @@ export default function About() {
 
           <div className="flex flex-col gap-12 md:gap-14">
             <div data-about-reveal>
-              <p className="mb-6 text-[22px] font-medium leading-[1.4] md:text-[26px]">
-                About Us
-              </p>
+              <h2 className="mb-6 text-[22px] font-medium leading-[1.4] md:text-[26px]">\n                About Us\n              </h2>
               <p className="text-[19px] leading-[1.65] text-[var(--color-fg)]/85 md:text-[21px]">
                 At FIVEO, we&apos;re not just a design team. We&apos;re your
                 creative partners. We help brands grow with smart, consistent,
@@ -91,9 +89,7 @@ export default function About() {
             </div>
 
             <div data-about-reveal>
-              <p className="mb-6 text-[22px] font-medium leading-[1.4] md:text-[26px]">
-                Our idealist
-              </p>
+              <h3 className="mb-6 text-[22px] font-medium leading-[1.4] md:text-[26px]">\n                Our idealist\n              </h3>
               <p className="text-[19px] leading-[1.65] text-[var(--color-fg)]/85 md:text-[21px]">
                 We believe great design is not just about how it looks. It&apos;s
                 about how it works. That&apos;s why we take the time to
