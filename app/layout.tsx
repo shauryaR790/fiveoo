@@ -27,10 +27,20 @@ const siteDescription =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "FIVEO — Branding, Web Design & Digital Experiences",
+    default: "FIVEO | Branding, Graphic Design, UI/UX & Web Design Studio",
     template: "%s | FIVEO",
   },
   description: siteDescription,
+  keywords: [
+    "branding studio",
+    "brand identity design",
+    "graphic design studio",
+    "UI UX design",
+    "website design",
+    "website development",
+    "motion graphics",
+    "creative studio for startups",
+  ],
   applicationName: "FIVEO",
   alternates: {
     canonical: "/",
@@ -39,7 +49,7 @@ export const metadata: Metadata = {
     type: "website",
     url: siteUrl,
     siteName: "FIVEO",
-    title: "FIVEO — Branding, Web Design & Digital Experiences",
+    title: "FIVEO | Branding, Graphic Design, UI/UX & Web Design Studio",
     description: siteDescription,
     images: [
       {
@@ -50,7 +60,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FIVEO — Branding, Web Design & Digital Experiences",
+    title: "FIVEO | Branding, Graphic Design, UI/UX & Web Design Studio",
     description: siteDescription,
     images: ["/images/reels.avif"],
   },
@@ -86,7 +96,49 @@ const organizationJsonLd = {
     "Website development",
     "Motion graphics",
     "Illustration",
+    "Creative subscription services",
+    "Design systems",
+    "Landing page design",
   ],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "FIVEO Creative Services",
+    itemListElement: [
+      {
+        "@type": "OfferCatalog",
+        name: "Graphic Design and Branding",
+        itemListElement: [
+          "Logo Design",
+          "Brand Guidelines",
+          "Brand Implementation",
+          "Pitch Deck Design",
+          "Social Media Design",
+        ].map((name) => ({ "@type": "Offer", "itemOffered": { "@type": "Service", name } })),
+      },
+      {
+        "@type": "OfferCatalog",
+        name: "Illustration and Motion Graphics",
+        itemListElement: [
+          "2D Illustration",
+          "Character Design",
+          "Logo Animation",
+          "2D Animation",
+        ].map((name) => ({ "@type": "Offer", "itemOffered": { "@type": "Service", name } })),
+      },
+      {
+        "@type": "OfferCatalog",
+        name: "UI, UX and Website Design",
+        itemListElement: [
+          "Mobile App Design",
+          "Website Design",
+          "Dashboard Design",
+          "Responsive Design",
+          "UX Design",
+          "Website Development",
+        ].map((name) => ({ "@type": "Offer", "itemOffered": { "@type": "Service", name } })),
+      },
+    ],
+  },
 };
 
 const websiteJsonLd = {
